@@ -26,9 +26,6 @@ Encrypted text: Mgl lefi lmiv qimri Dfyrk.
 2 - Decrypt text
 3 - Quit
 
-## Autorin
-Ich heiße Linda Humayun-Arfin und studiere Business Software Development an der Campus02. Hier habe ich das Program Textverschlüsselung aus dem ersten Semster in meiner Readme verfasst. 
-
 ## *Übungen*
 * [Exercise 1](exercise1_part1.md)
 * [Exercise 1 part 2](exercise1_part2.md)
@@ -36,3 +33,11 @@ Ich heiße Linda Humayun-Arfin und studiere Business Software Development an der
 
 ### Beschreibung der Übung 1 Part 2
 Ich habe eine Markdown Datei, exercise1_part2.md erstellt und dann das hier in dieser Übung verlinkt. 
+
+## Autorin
+Ich heiße Linda Humayun-Arfin und studiere Business Software Development an der Campus02. Hier habe ich das Program Textverschlüsselung aus dem ersten Semster in meiner Readme verfasst. Ich werde hier auch die weitere Übungsaufträgen vom Fach Konfigurationsmanagement schreiben. 
+
+## Links
+
+[GitHub Profileseite](https://github.com/lindaarfin/bsd25_humayun_linda.git)
+[Hochschule](https://www.campus02.at/)
