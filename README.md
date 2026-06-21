@@ -29,6 +29,7 @@ Encrypted text: Mgl lefi lmiv qimri Dfyrk.
 ## *Übungen*
 * [Exercise 1](exercise1_part1.md)
 * [Exercise 1 part 2](exercise1_part2.md)
+* [Exercise 1 part 3](exercise1_part3.md)
 
 
 ### Beschreibung der Übung 1 Part 2
@@ -42,3 +43,5 @@ Ich heiße Linda Humayun-Arfin und studiere Business Software Development an der
 [GitHub Profileseite](https://github.com/lindaarfin/bsd25_humayun_linda.git)
 
 [Hochschule](https://www.campus02.at/)
+
+### Exercise
