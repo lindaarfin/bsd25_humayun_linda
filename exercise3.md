@@ -5,5 +5,7 @@ In **IntelliJ IDEA** habe ich mein Code geschrieben, damit ich Jar ausführen ka
 Danach alles add und push. 
 Bild erstellt mit ex3_1.png. 
 
+Unit Test helfen dabei, Fehler im Code früherzeit zu erkennen.
+
 
 
