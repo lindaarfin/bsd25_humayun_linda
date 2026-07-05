@@ -1,3 +1,6 @@
+/**
+ * Unit test for Calculator class.
+ */
 package at.campus02.bsd;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
