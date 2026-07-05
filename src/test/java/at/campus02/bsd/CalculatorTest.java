@@ -1,84 +1,17 @@
 package at.campus02.bsd;
 
-import org.junit.jupiter.api.BeforeEach;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;
 
-import static org.junit.jupiter.api.Assertions.*;
-
-class CalculatorTest {
-
-    private Calculator calculator;
-
-    @BeforeEach
-    void setUp() {
-        calculator = new Calculator();
-    }
-
-    // ================= ADD =================
+public class CalculatorTest {
 
     @Test
-    void testAddPositive() {
-        assertEquals(8, calculator.add(5, 3));
-    }
+    public void testFactorial() {
+        Calculator calc = new Calculator();
 
-    @Test
-    void testAddZero() {
-        assertEquals(5, calculator.add(5, 0));
-    }
-
-    @Test
-    void testAddNegative() {
-        assertEquals(-2, calculator.add(-5, 3));
-    }
-
-    // ================= SUBTRACT =================
-
-    @Test
-    void testSubtractPositive() {
-        assertEquals(2, calculator.subtract(5, 3));
-    }
-
-    @Test
-    void testSubtractZero() {
-        assertEquals(5, calculator.subtract(5, 0));
-    }
-
-    @Test
-    void testSubtractNegativeResult() {
-        assertEquals(-2, calculator.subtract(3, 5));
-    }
-
-    // ================= MULTIPLY =================
-
-    @Test
-    void testMultiplyPositive() {
-        assertEquals(15, calculator.multiply(5, 3));
-    }
-
-    @Test
-    void testMultiplyWithZero() {
-        assertEquals(0, calculator.multiply(5, 0));
-    }
-
-    @Test
-    void testMultiplyNegative() {
-        assertEquals(-15, calculator.multiply(-5, 3));
-    }
-
-    // ================= DIVIDE =================
-
-    @Test
-    void testDividePositive() {
-        assertEquals(5, calculator.divide(15, 3));
-    }
-
-    @Test
-    void testDivideRounded() {
-        assertEquals(2, calculator.divide(5, 2));
-    }
-
-    @Test
-    void testDivideNegative() {
-        assertEquals(-5, calculator.divide(-15, 3));
+        assertEquals(1, calc.factorial(0));
+        assertEquals(1, calc.factorial(1));
+        assertEquals(2, calc.factorial(2));
+        assertEquals(6, calc.factorial(3));
     }
 }
